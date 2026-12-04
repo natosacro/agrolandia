@@ -8,26 +8,26 @@
   "bleifrei95": 1.83,
   "super98": 1.94,
   "diesel": 2.23,
-  "verificato": "2026-12-03T12:33:38.000Z"
+  "verificato": "2026-12-04T08:27:15.000Z"
  },
  "stazioni": {
   "landi-muri": {
-   "bleifrei95": 1.72,
-   "super98": 1.8,
-   "diesel": 2.12,
-   "data": "2026-11-30T21:45:39.424Z",
-   "fonte": "TCS",
-   "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:39:00.207Z"
-  },
-  "landi-reinach": {
-   "bleifrei95": 1.75,
-   "super98": 1.83,
-   "diesel": 2.13,
-   "data": "2026-12-02T06:11:38.175Z",
+   "bleifrei95": 1.69,
+   "super98": 1.78,
+   "diesel": 2.09,
+   "data": "2026-12-04T08:33:34.787Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:39:23.959Z"
+   "verificato": "2026-12-04T08:33:34.788Z"
+  },
+  "landi-reinach": {
+   "bleifrei95": 1.83,
+   "super98": 1.94,
+   "diesel": 2.23,
+   "data": "2026-12-04T08:33:58.788Z",
+   "fonte": "TCS",
+   "affidabilita": "OLD_LAST_UPDATE",
+   "verificato": "2026-12-04T08:33:58.788Z"
   },
   "landi-bellmund": {
    "bleifrei95": 1.89,
@@ -36,16 +36,16 @@
    "data": "2026-12-03T08:34:22.152Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:39:47.807Z"
+   "verificato": "2026-12-04T08:34:22.681Z"
   },
   "landi-herzogenbuchsee": {
    "bleifrei95": 1.76,
    "super98": 1.84,
    "diesel": 2.17,
-   "data": "2026-11-28T17:16:27.017Z",
+   "data": "2026-12-04T08:34:46.670Z",
    "fonte": "TCS",
-   "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:40:11.652Z"
+   "affidabilita": "CONFIDENT",
+   "verificato": "2026-12-04T08:34:46.670Z"
   },
   "landi-lyssach": {
    "bleifrei95": 1.81,
@@ -54,7 +54,7 @@
    "data": "2026-12-02T06:12:49.044Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:40:36.018Z"
+   "verificato": "2026-12-04T08:35:10.650Z"
   },
   "landi-steffisburg": {
    "bleifrei95": 1.77,
@@ -63,7 +63,7 @@
    "data": "2026-12-02T06:13:12.663Z",
    "fonte": "TCS",
    "affidabilita": "OLD_LAST_UPDATE",
-   "verificato": "2026-12-03T12:40:59.769Z"
+   "verificato": "2026-12-04T08:35:34.626Z"
   },
   "landi-aesch": {
    "bleifrei95": 1.82,
@@ -72,7 +72,7 @@
    "data": "2026-12-03T08:36:26.045Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:41:52.367Z"
+   "verificato": "2026-12-04T08:36:27.466Z"
   },
   "landi-gelterkinden": {
    "bleifrei95": 1.78,
@@ -81,7 +81,7 @@
    "data": "2026-12-02T06:14:28.611Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:42:16.103Z"
+   "verificato": "2026-12-04T08:36:51.342Z"
   },
   "landi-bulle": {
    "bleifrei95": 1.81,
@@ -90,7 +90,7 @@
    "data": "2026-11-30T21:49:18.745Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:42:39.927Z"
+   "verificato": "2026-12-04T08:37:15.360Z"
   },
   "landi-marly": {
    "bleifrei95": 1.83,
@@ -99,7 +99,7 @@
    "data": "2026-11-28T17:19:18.273Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:43:03.780Z"
+   "verificato": "2026-12-04T08:37:39.308Z"
   },
   "landi-alle": {
    "bleifrei95": 1.91,
@@ -108,16 +108,16 @@
    "data": "2026-12-03T10:48:12.496Z",
    "fonte": "TCS",
    "affidabilita": "OUTDATED_LAST_PRICE_UPDATE",
-   "verificato": "2026-12-03T12:43:27.616Z"
+   "verificato": "2026-12-04T08:38:03.294Z"
   },
   "landi-delemont": {
-   "bleifrei95": 1.82,
-   "super98": 1.92,
-   "diesel": 2.22,
-   "data": "2026-11-29T17:19:53.419Z",
+   "bleifrei95": 1.78,
+   "super98": 1.88,
+   "diesel": 2.21,
+   "data": "2026-12-04T08:38:27.259Z",
    "fonte": "TCS",
-   "affidabilita": "OLD_LAST_UPDATE",
-   "verificato": "2026-12-03T12:43:51.459Z"
+   "affidabilita": "FEW_RECENT_PRICES",
+   "verificato": "2026-12-04T08:38:27.259Z"
   },
   "landi-buchrain": {
    "bleifrei95": 1.84,
@@ -126,7 +126,7 @@
    "data": "2026-12-03T08:38:49.177Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:44:15.177Z"
+   "verificato": "2026-12-04T08:38:51.255Z"
   },
   "landi-hochdorf": {
    "bleifrei95": 1.84,
@@ -135,25 +135,25 @@
    "data": "2026-11-28T17:20:53.239Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:44:39.011Z"
+   "verificato": "2026-12-04T08:39:15.122Z"
   },
   "landi-malters": {
    "bleifrei95": 1.79,
    "super98": 1.89,
    "diesel": 2.19,
-   "data": "2026-11-26T08:44:58.392Z",
+   "data": "2026-12-04T08:39:38.987Z",
    "fonte": "TCS",
-   "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:45:02.739Z"
+   "affidabilita": "CONFIDENT",
+   "verificato": "2026-12-04T08:39:38.987Z"
   },
   "landi-reiden": {
    "bleifrei95": 1.87,
    "super98": 1.95,
    "diesel": 2.23,
-   "data": "2026-11-30T21:52:05.457Z",
+   "data": "2026-12-04T08:40:02.991Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:45:26.588Z"
+   "verificato": "2026-12-04T08:40:02.991Z"
   },
   "landi-schaffhausen": {
    "bleifrei95": 1.84,
@@ -162,7 +162,7 @@
    "data": "2026-12-03T08:40:24.350Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:45:50.324Z"
+   "verificato": "2026-12-04T08:40:26.992Z"
   },
   "landi-grenchen": {
    "bleifrei95": 1.79,
@@ -171,7 +171,7 @@
    "data": "2026-12-03T08:40:48.101Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:46:14.057Z"
+   "verificato": "2026-12-04T08:40:50.987Z"
   },
   "landi-wangen-bei-olten": {
    "bleifrei95": 1.82,
@@ -180,7 +180,7 @@
    "data": "2026-12-02T06:18:49.231Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:46:37.774Z"
+   "verificato": "2026-12-04T08:41:14.988Z"
   },
   "landi-kussnacht": {
    "bleifrei95": 1.84,
@@ -189,7 +189,7 @@
    "data": "2026-12-03T12:47:02.003Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:47:02.003Z"
+   "verificato": "2026-12-04T08:41:38.887Z"
   },
   "landi-schattdorf": {
    "bleifrei95": 1.84,
@@ -198,16 +198,16 @@
    "data": "2026-12-03T12:47:25.753Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:47:25.753Z"
+   "verificato": "2026-12-04T08:42:02.918Z"
   },
   "landi-lonay": {
-   "bleifrei95": 1.81,
+   "bleifrei95": 1.79,
    "super98": 1.97,
-   "diesel": 2.19,
-   "data": "2026-12-03T08:42:51.709Z",
+   "diesel": 2.18,
+   "data": "2026-12-04T08:42:55.782Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:48:18.368Z"
+   "verificato": "2026-12-04T08:42:55.782Z"
   },
   "landi-payerne": {
    "bleifrei95": 1.77,
@@ -216,16 +216,16 @@
    "data": "2026-12-03T08:43:15.561Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:48:42.234Z"
+   "verificato": "2026-12-04T08:43:19.783Z"
   },
   "landi-saxon": {
    "bleifrei95": 1.84,
    "super98": 1.92,
    "diesel": 2.23,
-   "data": "2026-12-03T12:49:06.094Z",
+   "data": "2026-12-04T08:43:43.781Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:49:06.094Z"
+   "verificato": "2026-12-04T08:43:43.781Z"
   },
   "landi-adlikon": {
    "bleifrei95": 1.84,
@@ -234,16 +234,16 @@
    "data": "2026-11-27T18:42:00.110Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:49:29.863Z"
+   "verificato": "2026-12-04T08:44:07.661Z"
   },
   "landi-durnten": {
    "bleifrei95": 1.83,
    "super98": 1.91,
    "diesel": 2.23,
-   "data": "2026-11-30T09:31:23.634Z",
+   "data": "2026-12-04T08:44:32.139Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:49:53.578Z"
+   "verificato": "2026-12-04T08:44:32.139Z"
   },
   "landi-monchaltorf": {
    "bleifrei95": 1.84,
@@ -252,7 +252,7 @@
    "data": "2026-11-30T09:31:47.504Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:50:17.729Z"
+   "verificato": "2026-12-04T08:44:56.142Z"
   },
   "landi-neftenbach": {
    "bleifrei95": 1.83,
@@ -261,7 +261,7 @@
    "data": "2026-12-02T06:22:51.122Z",
    "fonte": "TCS",
    "affidabilita": "FEW_RECENT_PRICES",
-   "verificato": "2026-12-03T12:50:41.563Z"
+   "verificato": "2026-12-04T08:45:20.005Z"
   },
   "landi-pfaffikon": {
    "bleifrei95": 1.84,
@@ -270,7 +270,7 @@
    "data": "2026-12-03T08:45:38.586Z",
    "fonte": "TCS",
    "affidabilita": "CONFIDENT",
-   "verificato": "2026-12-03T12:51:05.444Z"
+   "verificato": "2026-12-04T08:45:43.991Z"
   }
  }
 }
